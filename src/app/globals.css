@@ -716,3 +716,9 @@ select.pg-input { flex: 0 1 auto; appearance: none; padding-right: 32px; backgro
   .pg-h2 { font-size: 30px; }
   .pg-count { margin-left: 0; width: 100%; }
 }
+
+/* Shop (src/app/shop): affiliate links, labelled */
+.pb-shop-h { font-family: var(--font-display); font-weight: 800; font-size: clamp(44px, 6vw, 72px); line-height: .95; color: var(--text); margin-bottom: 14px; }
+.pb-shop-notice { border-left: 3px solid var(--sig); padding-left: 14px; }
+.pb-shop-grid a span { display: block; margin-top: 6px; }
+.pb-shop-grid .pb-shop-go { color: var(--text); font-weight: 600; }

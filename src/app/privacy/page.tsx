@@ -187,6 +187,11 @@ export default function PrivacyPage() {
                 </a>
               </li>
               <li>
+                <span className="text-[var(--text)]">Shop links</span> (when our shop lists products) — they go through
+                simdoctor.gg on to the shop. Some are affiliate links: the shop may set its own cookies on its site to
+                credit a sale to us. Shops don&apos;t send us your personal data, only the commission.
+              </li>
+              <li>
                 <span className="text-[var(--text)]">ConvertKit</span> (email, when connected) —{' '}
                 <a
                   href="https://convertkit.com/privacy"
